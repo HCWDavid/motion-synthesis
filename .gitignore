@@ -138,3 +138,19 @@ slurm**/
 *.err
 *.slurm
 .vscode/
+
+# Large data directories (do not push)
+dataset/
+external/
+output/
+results/
+
+# Environment files
+.env
+*.env
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+save/
